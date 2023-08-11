@@ -4,3 +4,7 @@ Gecko Bootloader basically has two significant forms, older AppBuilder based whi
 
 ## Generating Gecko Bootloader image files
 * [As a Post Build step](Generating%20Gecko%20Bootloader%20Files%20As%20A%20Post%20Build%20Step) [[Generating Gecko Bootloader Files As A Post Build Step]]
+
+## Simplicity Commander
+Critical tool for gennerating GBL files and manipulating other related data.
+* [UG162: Simplicity Commander Reference Guide](https://www.silabs.com/documents/public/user-guides/ug162-simplicity-commander-reference-guide.pdf)
