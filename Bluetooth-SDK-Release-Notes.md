@@ -1,5 +1,6 @@
 Release Notes
-* [6.0.0](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-6.0.0.0.pdf)
+* [7.0.0 — 7.0.1](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-7.0.1.0.pdf)
+* [6.0.0 — 6.2.0](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-6.2.0.0.pdf)
 * [5.0.0 — 5.1.2](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-5.1.2.0.pdf)
 * [4.0.0 — 4.2.0](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-4.2.0.0.pdf)
 * [3.3.0 — 3.3.2](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-3.3.2.0.pdf)
