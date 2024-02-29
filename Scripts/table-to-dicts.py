@@ -30,6 +30,9 @@ for line in lines :
     if 'header' == state :
         if isHeader(tokens) :
             columns = len(tokens)
+            titles = [s.strip() for s in htokens]
+            print('titles:',titles)
+            key_column = titles.index(args.key)
             if 0 == len(tokens[0].strip()) :
                 first = 1
             else :
@@ -38,10 +41,7 @@ for line in lines :
                 last = columns - 2
             else :
                 last = columns - 1
-                htokens = tokens
-            titles = [s.strip() for s in htokens]
-            key_column = titles.index(args.key)
-            for i in range(1,columns-1) :
+            for i in range(first,last+1) :
                 dicts[titles[i]] = {}
             state = 'body'
         else :
