@@ -1,4 +1,3 @@
-Namespace(dicts=['GSDK.dict', 'Gecko_Bootloader.dict', 'Bluetooth_SDK.dict', 'AppLoader_Version.dict', 'Flex_SDK.dict', 'EmberZnet.dict', 'GCC_Version.dict', 'IAR_Version.dict'], key='GSDK')
 GSDK  |Gecko Bootloader|Bluetooth SDK|AppLoader Version|Flex SDK|EmberZnet|GCC Version|IAR Version
 ------|----------------|-------------|-----------------|--------|---------|-----------|-----------
 1.0.1 |                |             |                 |1.1.1.  |5.9.2.   |           |           
