@@ -90,6 +90,8 @@ BLE SDK | Date | GCC | IAR | GA
 6.2.0 | 09 Oct 2023 | 10.3.10 | 9.20.4 |  
 7.0.0 | 13 Dec 2023 | 12.2.1 | 9.40.1 | 23Q4
 7.0.1 | 14 Feb 2024 | 12.2.1 | 9.40.1 | 23Q4patch1
+7.1.0 | 10 Apr 2024 | 12.2.1 | 9.40.1 | 23Q4patch2
+7.1.1 | 02 May 2024 | 12.2.1 | 9.40.1 | 23Q4patch3
 
 </div></div></div><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
