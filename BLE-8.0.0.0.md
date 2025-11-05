@@ -1,0 +1,1 @@
+* [Release Notes](https://www.silabs.com/documents/public/release-notes/bt-software-release-notes-8.0.0.0.pdf)
