@@ -1,0 +1,1 @@
+* [Release Notes](https://docs.silabs.com/sisdk-release-notes/2025.6.1/sisdk-bt-release-notes/)
